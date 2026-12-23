@@ -1,1 +1,1 @@
-bfs traversal of directory
+directory files sorter using bfs
