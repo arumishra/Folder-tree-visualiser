@@ -28,7 +28,7 @@ python -m pip install networkx matplotlib
 Go to the folder you want to visualize and run the script:
 
 ```bash
-python path/to/bfs.py
+python graph.py
 ```
 
 A window opens with the graph. Once you close it, the script prints the names of all the files it found.
